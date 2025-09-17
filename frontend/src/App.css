@@ -15,6 +15,16 @@
   --tw-gradient-to: #f7fdf9;
 }
 
+/* Hide Emergent badge */
+#emergent-badge,
+[id*="emergent"],
+[class*="emergent"],
+a[href*="emergent.sh"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+
 /* Scrollbar styling */
 ::-webkit-scrollbar {
   width: 6px;
